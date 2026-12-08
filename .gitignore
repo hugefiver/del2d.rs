@@ -1,0 +1,12 @@
+/target/
+/.idea/
+/.vscode/
+*.pdb
+*.exe
+*.dll
+*.dylib
+*.so
+*.rlib
+*.rmeta
+*.profraw
+*.profdata
